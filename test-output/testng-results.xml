@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T10:33:31 IST" name="Framework Suite" finished-at="2026-05-21T10:34:32 IST" duration-ms="61480">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T10:33:31 IST" name="Automation Test" finished-at="2026-05-21T10:34:32 IST" duration-ms="61480">
+      <class name="com.qentelli.architectureTestNG.tests.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.ProductTest@f9879ac]" started-at="2026-05-21T10:34:21 IST" name="setup" finished-at="2026-05-21T10:34:23 IST" duration-ms="1915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAddingProducts()[pri:0, instance:com.qentelli.architectureTestNG.tests.ProductTest@f9879ac]" started-at="2026-05-21T10:34:23 IST" name="verifyAddingProducts" finished-at="2026-05-21T10:34:24 IST" duration-ms="773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddingProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.ProductTest@f9879ac]" started-at="2026-05-21T10:34:24 IST" name="tearDown" finished-at="2026-05-21T10:34:24 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.architectureTestNG.tests.ProductTest -->
+      <class name="com.qentelli.architectureTestNG.tests.CheckoutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.CheckoutTest@5f4d427e]" started-at="2026-05-21T10:34:28 IST" name="setup" finished-at="2026-05-21T10:34:30 IST" duration-ms="1992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCheckoutFlow()[pri:0, instance:com.qentelli.architectureTestNG.tests.CheckoutTest@5f4d427e]" started-at="2026-05-21T10:34:30 IST" name="verifyCheckoutFlow" finished-at="2026-05-21T10:34:32 IST" duration-ms="1709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.CheckoutTest@5f4d427e]" started-at="2026-05-21T10:34:32 IST" name="tearDown" finished-at="2026-05-21T10:34:32 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.architectureTestNG.tests.CheckoutTest -->
+      <class name="com.qentelli.architectureTestNG.tests.CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.CartTest@37f21974]" started-at="2026-05-21T10:34:24 IST" name="setup" finished-at="2026-05-21T10:34:27 IST" duration-ms="2070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCartFunctionality()[pri:0, instance:com.qentelli.architectureTestNG.tests.CartTest@37f21974]" started-at="2026-05-21T10:34:27 IST" name="verifyCartFunctionality" finished-at="2026-05-21T10:34:28 IST" duration-ms="1037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.CartTest@37f21974]" started-at="2026-05-21T10:34:28 IST" name="tearDown" finished-at="2026-05-21T10:34:28 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.architectureTestNG.tests.CartTest -->
+      <class name="com.qentelli.architectureTestNG.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:31 IST" name="setup" finished-at="2026-05-21T10:33:37 IST" duration-ms="5422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:37 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:33:37 IST" duration-ms="611" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:37 IST" name="tearDown" finished-at="2026-05-21T10:33:38 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:38 IST" name="setup" finished-at="2026-05-21T10:33:40 IST" duration-ms="2754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:40 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:33:51 IST" duration-ms="10526" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login failed for valid user : locked_out_user expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login failed for valid user : locked_out_user expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.qentelli.architectureTestNG.tests.LoginTest.verifyLogin(LoginTest.java:56)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:51 IST" name="tearDown" finished-at="2026-05-21T10:33:51 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:51 IST" name="setup" finished-at="2026-05-21T10:33:54 IST" duration-ms="2345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:54 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:33:54 IST" duration-ms="492" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:54 IST" name="tearDown" finished-at="2026-05-21T10:33:55 IST" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:55 IST" name="setup" finished-at="2026-05-21T10:33:57 IST" duration-ms="1908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:33:57 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:34:02 IST" duration-ms="5510" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[performance_glitch_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:02 IST" name="tearDown" finished-at="2026-05-21T10:34:02 IST" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:02 IST" name="setup" finished-at="2026-05-21T10:34:04 IST" duration-ms="2000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:04 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:34:05 IST" duration-ms="475" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[error_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:05 IST" name="tearDown" finished-at="2026-05-21T10:34:05 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:05 IST" name="setup" finished-at="2026-05-21T10:34:08 IST" duration-ms="2755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:08 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:34:08 IST" duration-ms="449" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[visual_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:08 IST" name="tearDown" finished-at="2026-05-21T10:34:09 IST" duration-ms="322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:09 IST" name="setup" finished-at="2026-05-21T10:34:10 IST" duration-ms="1294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:10 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-05-21T10:34:21 IST" duration-ms="11115" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[varshitha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dommeti]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qentelli.architectureTestNG.tests.LoginTest@6a62689d]" started-at="2026-05-21T10:34:21 IST" name="tearDown" finished-at="2026-05-21T10:34:21 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qentelli.architectureTestNG.tests.LoginTest -->
+    </test> <!-- Automation Test -->
+  </suite> <!-- Framework Suite -->
+</testng-results>
